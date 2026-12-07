@@ -2,7 +2,7 @@
 
 Predicts whether a Steam game review **recommends** the game or not, using only the review text. Built with Python and scikit-learn as the final project for AIT 360: Text Mining & Natural Language Processing.
 
-**Notebook:** [`Steam_Review_Analysis.ipynb`](Steam_Review_Analysis.ipynb) | **Rendered version with outputs:** [`Steam_Review_Analysis.html`](Steam_Review_Analysis.html)
+**Notebook:** [`Steam_Review_Analysis.ipynb`](Steam_Review_Analysis.ipynb) 
 
 ## Overview
 - **Data:** [Steam Reviews](https://www.kaggle.com/datasets/andrewmvd/steam-reviews) on Kaggle (about 6.4M reviews). I sampled 320,855 reviews and cleaned them to **95,055** (76,044 train / 19,011 test).
@@ -56,7 +56,6 @@ To change the amount of data used, edit `SAMPLE_FRAC` (share of each chunk sampl
 ```
 .
 ├── Steam_Review_Analysis.ipynb     # Full analysis notebook
-├── Steam_Review_Analysis.html      # Notebook exported with outputs
 ├── requirements.txt
 ├── data/
 │   └── README.md                   # How to download the dataset (CSV not included)
